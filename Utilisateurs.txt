@@ -1,0 +1,124 @@
+1;Utilisateur_1;romance;Léonardo DiCaprio;David Fincher;5
+Titanic
+Pretty Woman
+Notting Hill
+A Star Is Born
+Mr. & Mrs. Smith
+2;Utilisateur_2;romance;Russell Crowe;James Cameron;5
+Darty Dancing
+Call Me By Your Name
+Nos Etoiles Contraires
+Purple Hearts
+Ghost
+3;Utilisateur_3;sport;Léonardo DiCaprio;Peter Jackson;5
+Le diner de cons
+Les Visiteurs
+Very Bad Trip
+Le Prenom
+Les Bronzes
+4;Utilisateur_4;romance;Léonardo DiCaprio;James Cameron;5
+Back to school
+Agents presque secrets
+Me time : enfin seul ?
+Braquage à l’ancienne
+Les UnderDoggs
+5;Utilisateur_5;romance;Sylvester Stallone;Peter Jackson;5
+Jason Bourne
+Mission: Impossible : Dead Reckoning Part One
+Gladiator
+En plein vol
+Fast and furious X
+6;Utilisateur_6;science fiction;Matt Damon;Ridley Scott;5
+The Takeover
+Soixante minute
+Suicide squad
+Tyler rake
+Creed
+7;Utilisateur_7;action;Russell Crowe;James Cameron;5
+Star Wars: The Force Awakens
+The Lord of the Rings
+Godzilla vs Kong
+Venom
+Ready Player One
+8;Utilisateur_8;sport;Julia Roberts;James Cameron;5
+Ninja turtles 2
+Spaceman
+Code 8
+Transformers
+Endgame
+9;Utilisateur_9;historique;Matt Damon;Peter Jackson;5
+The babysitter killer queen
+it
+Annabelle
+Alien
+Le retour de Chucky
+10;Utilisateur_10;action;Sylvester Stallone;David Fincher;5
+The delivrance
+Get out
+American Nightmare
+Action ou vérité
+Massacre à la tronçonneuse
+11;Utilisateur_11;romance;Léonardo DiCaprio;Ridley Scott;5
+La-Haut
+cars
+Le Roi Lion
+Akira
+Shrek
+12;Utilisateur_12;sport;Russell Crowe;Peter Jackson;5
+Doraemon et Moi
+Mon voisin totoro
+Pokémon Mewtwo contre-attaque
+BLAME !
+Porco Rosso
+13;User_13;historique;Leonardo DiCaprio;James Cameron;5
+Rocky
+Challengers
+Le mans 66
+La méthode williams
+The blind side
+14;User_14;historique;Julia Roberts;James Cameron;5
+Amateur
+Rez Ball
+Le haut du panier
+Space Jam
+Boxeur
+15;Utilisateur_15;horreur;Julia Roberts;James Cameron;5
+La Liste De Schindler
+Oppenheimer
+The Social Network
+Une Vie
+Le Roi
+16;Utilisateur_16;horreur;Leonardo DiCaprio;James Cameron;5
+The Fall Of The Roman Empire
+Einstein Et La Bombe
+Outlaw King
+La Bataille de l'Escaut
+Arrete Moi si tu peux
+17;Utilisateur_17;action;Sylvester Stallone;JJ Abrams;5
+Titanic
+Notting Hill
+A Star Is Born
+Me time : enfin seul ?
+Les Bronzes
+18;Utilisateur_18;action;Matt Damon;James Cameron;5
+Gladiator
+Jason Bourne
+Mission: Impossible – Dead Reckoning Part One
+The Lord of the Rings
+Spaceman
+19;User_19;horreur;Leonardo DiCaprio;JJ Abrams;5
+it
+Annabelle
+Alien
+Akira
+Doraemon et Moi
+20;Utilisateur_20;historique;Matt Damon;Paul Greengrass;5
+Le mans 66
+La méthode williams
+The blind side
+La Liste De Schindler
+Einstein Et La Bombe
+21;;;;;0
+21;;;;;0
+21;hk :;comedie, action
+; bjl ;hk: k;0

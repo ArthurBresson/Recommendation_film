@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1734592115 source:c:\users\arthu\onedrive - université de technologie de troyes\bureau\cours tc03\nf06\projet\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1734848685 source:c:\users\arthu\onedrive - université de technologie de troyes\bureau\cours tc03\nf06\projet\test_c.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1735233245 source:c:\users\arthu\onedrive - université de technologie de troyes\bureau\cours tc03\nf06\projet\test_c2.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
